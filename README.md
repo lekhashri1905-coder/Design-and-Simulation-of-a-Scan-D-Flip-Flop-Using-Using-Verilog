@@ -144,7 +144,8 @@ endmodule
 
 ### Simulation Waveforms
 
-//Attach the simulatation waveform here
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/0fa40f71-7702-4251-bca5-f77cba6ca10b" />
+
 
 
 ## Results
